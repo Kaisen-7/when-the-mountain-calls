@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>WHEN THE MOUNTAIN CALLS</h1>
+  <p class="tag">An ASCII roguelike of one pass, nine regions, and the gear that decides who comes back.</p>
+</header>
+<main>
+  <section class="map-wrap">
+    <pre id="map" aria-label="ASCII map of the mountain pass"></pre>
+    <div id="banner" class="hidden"></div>
+  </section>
+  <aside>
+    <div class="panel quest">
+      <h2 id="quest-title">The Quest</h2>
+      <p id="quest-text"></p>
+      <p id="clue" class="clue">No clue read yet. Find a standing stone <b>?</b> — it never lies.</p>
+    </div>
+    <div class="panel stats">
+      <div><span>Health</span><b id="hp"></b></div>
+      <div><span>Rations</span><b id="food"></b></div>
+      <div><span>Turn</span><b id="turn"></b></div>
+      <div><span>Seed</span><b id="seed"></b></div>
+      <div><span>Region</span><b id="region"></b></div>
+      <div><span>Weather</span><b id="weather"></b></div>
+    </div>
+    <div class="panel">
+      <h2>The Nine Regions</h2>
+      <pre id="minimap"></pre>
+    </div>
+    <div class="panel">
+      <h2>Gear Carried</h2>
+      <ul id="gear"></ul>
+    </div>
+    <div class="panel log-panel">
+      <h2>Pass Log</h2>
+      <ul id="log"></ul>
+    </div>
+    <div class="panel keys">
+      <h2>Keys</h2>
+      <p><b>Arrows / WASD / HJKL</b> move &amp; bump-attack · <b>.</b> wait ·
+      <b>f</b> eat ration · <b>x</b> examine tile · <b>r</b> restart seed ·
+      <b>n</b> new seed · <b>m</b> sound</p>
+      <p class="legend">@ you · w wolf · W wraith · B beast · ? clue stone ·
+      ★ relic · † shrine · % ice · : dark · = chasm · ^ peak · T pine</p>
+    </div>
+  </aside>
+</main>
+<footer>Original ASCII art and code, drawn in the browser. No assets borrowed.</footer>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
